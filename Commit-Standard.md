@@ -42,3 +42,8 @@ Use to reference issues affected by the code changes.
 
 * feat(order) : add purchase order button 
 * docs(readme) : document how to get started 
+
+
+***
+
+Standard by Mostafa Zaki [taken here](https://hashnode.com/post/which-commit-message-convention-do-you-use-at-work-ck3e4jbdd00zyo4s1h7mc7e0g/answer/ck4mwccd300qrdes173jqx2vw)
