@@ -21,3 +21,9 @@ And I had to run the --hidden-import for PIL
 
 **pyinstaller --onefile --windowed --noconfirm --icon=logo.ico --hidden-import=PIL --collect-all tinify --add-data "logo_w_letters.png:." Picturess.py**
  
+# Pyinstaller not working on windows 
+4/6/22
+I was traying to use pyinstaller on windows, it did not work with the same command, so i searched the web and i found this: https://github.com/pyinstaller/pyinstaller/issues/3968
+So I changed the command to this: 
+**py -m PyInstaller --onefile --windowed --noconfirm --icon=logo.ico --hidden-import=PIL --collect-all tinify --add-data "logo_w_letters.png;." Picturess.py**
+And the app works perfectly 
