@@ -57,3 +57,12 @@ This also interfere with tinter's file chooser, so I found another library calle
 The other thing is regarding a certificate, so the Tinify's API, use a library to send and receive information from the web, that is http requests, so for this, the API use python's requests library, so I learned that when making these requests, the requests lib needs a certificate, normally this certificate lives in the library installation files, so it works great in production, but the thing is, running the distribution files, the library can't find the certificate. But pyinstaller, creates a folder named certifi, inside this folder, lives the certificate, that the library needs. Thanks to this [Stackoverflow's question ](https://stackoverflow.com/questions/46119901/python-requests-cant-find-a-folder-with-a-certificate-when-converted-to-exe)I solved the problem. 
 
 Now the app is complete, and version 0.1.1 is out. 
+
+
+# Kivy GUI - Issue Change Api Key 
+d/m/y
+
+14/7/22
+
+Just a little thing I found out, when trying to add more widgets to a popup, with the popup widget, you can only add 1 widget, but then you can create a layout with the widgets that you want and add that layout to the popup. 
+Also, there was a little problem with trying to add a text input to a popup widget, turns out that, the text input widget has the option "focus=true/false", so when the text input is created, if you start typing, you type automatically in the text input, but when trying to add a text input with that option to the popup, it didn't  work, you can't even type in it, so without that option, the user can type normally. This only happened when adding a text input with the option focus, to a popup. 
