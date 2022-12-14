@@ -7,13 +7,13 @@ _Run these commands inside the src folder_
 
 * With Command Line
 
-      py -m nuitka --onefile --output-dir=../build/dist --windows-icon-from-ico=../images/logo.ico --include-data-files=./*.kv=./ --include-data-files=../resources/*.json=./ --include-data-files=../resources/*.png=./ --python-flag=-O Picturess.py
+      py -m nuitka --standalone--output-dir=../build/dist --windows-icon-from-ico=../images/logo.ico --include-data-files=./*.kv=./ --include-data-files=../resources/*.json=./ --include-data-files=../resources/*.png=./ --python-flag=-O Picturess.py
 
 
 
 * Without command line 
 
-      py -m nuitka --onefile --windows-disable-console --output-dir=../build/dist --windows-icon-from-ico=../images/logo.ico --include-data-files=./*.kv=./ --include-data-files=../resources/*.json=./ --include-data-files=../resources/*.png=./ --python-flag=-O Picturess.py
+      py -m nuitka --standalone--windows-disable-console --output-dir=../build/dist --windows-icon-from-ico=../images/logo.ico --include-data-files=./*.kv=./ --include-data-files=../resources/*.json=./ --include-data-files=../resources/*.png=./ --python-flag=-O Picturess.py
 
 
 
